@@ -1,0 +1,88 @@
+body {
+    font-family: sans-serif;
+    background: blue;
+}
+h1 {
+    text-align: center;
+    font-size: 50px;
+    font-family: cursive;
+    color: aqua;
+}
+h2 {
+    text-align: center;
+    font-size: 40px;
+    color: black;
+}
+h4 {
+    text-align: left;
+    font-size: 25px;
+    color: black;
+    font-family: cursive;
+}
+p {
+    margin: 20px;
+}
+#img1 {
+    margin-top: 2px;
+    margin-bottom: 5px;
+    font-size: 10px;
+    font-style: italic;
+    text-indent: 10px;
+}
+hr {
+    border: 1px solid black;
+}
+#alllgemein {
+    display: block;
+    margin: auto;
+    /*border: 1px solid black;*/
+    width: 98%;
+}
+#alllgemein.alllgemein1 {
+    display: inline-block;
+    width: 55%
+}
+#alllgemein.alllgemein2 {
+    display: inline-block;
+    width: 50%
+}
+span {
+    color: #FF4433;
+}
+ul#ulWithout {
+    margin-left: 30px;
+    line-height: 1.33;
+    text-indent: -30px each-line;
+}
+h5 {
+    font-style: italic;
+    text-align: left;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-indent: 30px each-line;
+}
+span#orng {
+    color: orange;
+}
+#skimming {
+    margin-left: 30px;
+    width: 800px
+}
+a {
+    color: black;
+}
+a#red {
+    color: #FF4433;
+}
+p#indent {
+    margin-left: 50px;
+}
+#teer,#brenn {
+    width: 300px;
+}
+#str,#sperr, #tier {
+    width: 500px;
+}
+#dwhbr {
+    width: 800px;
+}
